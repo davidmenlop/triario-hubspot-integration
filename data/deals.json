@@ -1,0 +1,20 @@
+[
+  {
+    "dealname": "Enterprise License - Acme Corp",
+    "amount": "25000",
+    "dealstage": "appointmentscheduled",
+    "pipeline": "default"
+  },
+  {
+    "dealname": "Consulting Services - TechStart",
+    "amount": "8500",
+    "dealstage": "qualifiedtobuy",
+    "pipeline": "default"
+  },
+  {
+    "dealname": "Annual Subscription - GlobalInc",
+    "amount": "15000",
+    "dealstage": "presentationscheduled",
+    "pipeline": "default"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "name": "triario-hubspot-integration",
+  "version": "1.0.0",
+  "description": "NodeJS - HubSpot CRM Integration - Technical Test",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test tests/**/*.test.js",
+    "test:fundamentals": "node --test tests/unit/fundamentals/*.test.js",
+    "test:utils": "node --test tests/unit/utils/*.test.js",
+    "test:services": "node --test tests/unit/services/*.test.js",
+    "verify": "node src/examples/verify-connection.js",
+    "list-contacts": "node src/examples/list-contacts.js",
+    "create-contact": "node src/examples/create-contact.js",
+    "create-deal": "node src/examples/create-deal.js",
+    "associate": "node src/examples/associate-contact-deal.js",
+    "sync-contacts": "node src/examples/sync-contacts.js",
+    "sync-deals": "node src/examples/sync-deals.js",
+    "callbacks": "node src/fundamentals/callbacks.js",
+    "async-await": "node src/fundamentals/asyncAwait.js",
+    "modules": "node src/fundamentals/main.js",
+    "streams": "node src/utils/streams.js"
+  },
+  "keywords": ["hubspot", "crm", "nodejs", "integration"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0"
+  }
+}
