@@ -101,8 +101,6 @@ Edit `.env` with your credentials:
 ```env
 HUBSPOT_ACCESS_TOKEN=pat-xxx...
 HUBSPOT_PORTAL_ID=your_portal_id
-HUBSPOT_PIPELINE_ID=your_pipeline_id
-HUBSPOT_STAGE_ID=your_stage_id
 ```
 
 ### 6. Verify Connection
