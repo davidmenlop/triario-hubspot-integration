@@ -120,10 +120,32 @@ npm run verify
 | `npm run verify` | Verify HubSpot API connection |
 | `npm run list-contacts` | List all contact names (with pagination) |
 | `npm run create-contact` | Create a new contact |
+| `npm run update-contact <id> field=value` | Update contact properties |
+| `npm run delete-contact <id>` | Delete a contact |
 | `npm run create-deal` | Create a new deal |
+| `npm run update-deal <id> field=value` | Update deal properties |
+| `npm run delete-deal <id>` | Delete a deal |
 | `npm run associate <contactId> <dealId>` | Associate contact to deal |
 | `npm run sync-contacts` | Sync contacts from `data/contacts.json` |
 | `npm run sync-deals` | Sync deals from `data/deals.json` |
+
+#### Examples
+
+```bash
+# Update contact
+npm run update-contact 12345 firstname=John lastname=Doe
+npm run update-contact 12345 email=newemail@example.com phone=+1234567890
+
+# Delete contact
+npm run delete-contact 12345
+
+# Update deal
+npm run update-deal 12345 amount=10000
+npm run update-deal 12345 dealname="Updated Deal" amount=15000 dealstage=closedwon
+
+# Delete deal
+npm run delete-deal 12345
+```
 
 ### Node.js Fundamentals
 
