@@ -15,14 +15,13 @@ const uppercaseTransform = new Transform({
 console.log('Original:', sourceData);
 console.log('Transformed (via stream):');
 
-const pipeline = readable.pipe(uppercaseTransform).pipe(process.stdout);
-
-pipeline.on('finish', () => {
-  process.stdout.write('\n');
-  process.exit(0);
+let output = '';
+uppercaseTransform.on('data', (chunk) => {
+  output += chunk.toString();
 });
 
-pipeline.on('error', (err) => {
-  console.error('Stream error:', err);
-  process.exit(1);
+uppercaseTransform.on('end', () => {
+  console.log(output);
 });
+
+readable.pipe(uppercaseTransform);

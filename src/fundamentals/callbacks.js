@@ -9,17 +9,19 @@ const simulateAsyncOperation = (data, callback) => {
   }, 1000);
 };
 
-console.log('--- Section 1.1: Asynchrony and Callbacks ---');
-console.log('Starting async operation with callback...');
+if (require.main === module) {
+  console.log('--- Section 1.1: Asynchrony and Callbacks ---');
+  console.log('Starting async operation with callback...');
 
-simulateAsyncOperation({ message: 'Hello from callback pattern' }, (error, result) => {
-  if (error) {
-    console.error('Error:', error);
-    return;
-  }
-  console.log('Callback result:', JSON.stringify(result, null, 2));
-});
+  simulateAsyncOperation({ message: 'Hello from callback pattern' }, (error, result) => {
+    if (error) {
+      console.error('Error:', error);
+      return;
+    }
+    console.log('Callback result:', JSON.stringify(result, null, 2));
+  });
 
-console.log('This line executes before the callback completes (non-blocking).');
+  console.log('This line executes before the callback completes (non-blocking).');
+}
 
 module.exports = { simulateAsyncOperation };
